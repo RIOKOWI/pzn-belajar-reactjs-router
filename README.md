@@ -112,5 +112,6 @@ contoh di file :
 - [src\data\Product.jsx](src\data\Product.jsx)
 - [src\data\Customer.jsx](src\data\Customer.jsx)
 - [src\data\Seller.jsx](src\data\Seller.jsx)
+- [src\data\Data.jsx](src\data\Data.jsx)
 
 ---
