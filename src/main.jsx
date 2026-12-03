@@ -9,6 +9,7 @@ import Product from './data/Product.jsx'
 import Seller from './data/Seller.jsx'
 import Customer from './data/Customer.jsx'
 import Data from './data/Data.jsx'
+import DataLayout from './data/DataLayout.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -18,7 +19,7 @@ createRoot(document.getElementById('root')).render(
           <Route path="/about" element={<About/>}/>  {/* path=kasih nama route element=ararhin ke page */}
 
           {/* nested route */}
-          <Route path="/data">
+          <Route path="/data" element={<DataLayout/>}> {/* data layout mengandung outlet yang bisa berganti dinamis sesuai dengan child page nya */}
             <Route index element={<Data/>}/> {/* index route, baseUrl/data  muncul data page */}
             <Route path="products" element={<Product/>}/> {/* baseUrl/data/products */}
             <Route path="customers" element={<Customer/>}/> {/* baseUrl/data/customers */}
