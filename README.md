@@ -49,3 +49,17 @@
 - [https://github.com/remix-run/react-router](https://github.com/remix-run/react-router)
 
 
+---
+
+
+# Setup
+## Setup
+- Berbeda Saat dengan MPA, ketika membuat SPA, kita cukup membuat satu halaman html sebagai entry point (titik masuk) semua request
+- Nanti, penentuan komponen mana yang akan ditampilkan, diurus oleh React Router
+
+## BrowserRouter
+- Ketika menggunakan React Router, saat membuat melakukan render komponen menggunakan React, kita bisa bungkus aplikasi React kita menggunakan komponen BrowserRouter 
+- [https://api.reactrouter.com/v7/functions/react_router.BrowserRouter.html](https://api.reactrouter.com/v7/functions/react_router.BrowserRouter.html)
+
+contoh di file :
+- [src\main.jsx](src\main.jsx)
