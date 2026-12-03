@@ -261,4 +261,24 @@ contoh di file :
 
 
 contoh di file :
-- []()
+- [src\data\ProductSearch.jsx](src\data\ProductSearch.jsx)
+- [src\data\DataLayout.jsx](src\data\DataLayout.jsx)
+- [src\main.jsx](src\main.jsx)
+
+
+---
+
+# Use Location
+## Use Location
+- Untuk mendapatkan URL saat ini, sebenarnya kita bisa menggunakan window.location.href
+- Tapi React Router menyediakan Hook useLocation(), yang bisa digunakan untuk mendapatkan lokasi path saat ini
+- [https://api.reactrouter.com/v7/functions/react_router.useLocation.html](https://api.reactrouter.com/v7/functions/react_router.useLocation.html)
+- Hasil return dari useLocation() adalah object Location, sehingga kita bisa dapat informasi lengkap dari location, seperti path, query sampai ke #fragment
+- [https://api.reactrouter.com/v7/interfaces/react_router.Location.html](https://api.reactrouter.com/v7/interfaces/react_router.Location.html)
+
+## Tugas
+- Kita akan coba tambahkan di footer komponen DataLayout, informasi location saat ini
+- Sehingga setiap berpindah lokasi, kita bisa melihat lokasinya di footer
+
+contoh di file :
+- [src\data\DataLayout.jsx](src\data\DataLayout.jsx)

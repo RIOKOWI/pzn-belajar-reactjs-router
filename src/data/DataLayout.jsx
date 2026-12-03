@@ -1,7 +1,9 @@
-import { Link, NavLink, Outlet } from "react-router";
+import { Link, NavLink, Outlet, useLocation } from "react-router";
 import "../assets/data.css" // import css 
 
 export default function DataLayout(){
+    const location = useLocation();
+
     return(
 
         <>
@@ -31,7 +33,7 @@ export default function DataLayout(){
                 <li><NavLink to="/data/products">Products</NavLink></li> 
                 <li><NavLink to="/data/customers">Customers</NavLink></li>
                 <li><NavLink to="/data/sellers">Sellers</NavLink></li>
-                <li><NavLink to="/data/search">Search Product</NavLink></li>
+                <li><NavLink to="/data/products/search">Search Product</NavLink></li>
 
                 <li><NavLink to={{ 
                     pathname:"/data/products",
@@ -46,6 +48,7 @@ export default function DataLayout(){
         </div>
         <div>
             <p>Footer</p>
+            <p>Location : {location.pathname}{location.search}{location.hash}{location.state}</p> {/* buat nampilin path,search param, hash sama state */}
         </div>
         </>
     )
