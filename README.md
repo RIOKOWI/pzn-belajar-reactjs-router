@@ -184,4 +184,40 @@ contoh di file :
 - Sekarang kita akan coba buat komponen NotFound, dan registrasikan ke Route path /*
 
 
+contoh di file :
+- [src\Image.jsx](src\Image.jsx)
+- [src\NotFound.jsx](src\NotFound.jsx)
+- [src\main.jsx](src\main.jsx)
 
+---
+# Navigation
+## Navigation
+- Salah satu yang biasa kita lakukan saat membuat web, adalah berpindah dari satu halaman ke halaman yang lainnya
+- Biasanya untuk perpindahan halaman, kita biasanya akan menggunakan Anchor Element, yaitu menggunakan tag <a>
+- Namun permasalahannya adalah, ketika menggunakan Anchor Element, maka browser akan melakukan reload ke halaman baru, yang artinya halaman akan dimuat ulang, termasuk object React juga akan dibuat ulang semuanya
+- Hal ini mungkin akan memperlambat proses perpindahan halaman
+
+## Tugas
+- Kita akan ubah komponen DataLayout agar di bagian atas terdapat menu menuju semua halaman data
+
+## Link Element
+- React Router menyediakan komponen Link
+- Komponen Link ini digunakan sebagai pengganti Anchor Element
+- Berbeda dengan Anchor Element, komponen Link ini tidak akan melakukan reload halaman
+- [https://api.reactrouter.com/v7/functions/react_router.Link.html](https://api.reactrouter.com/v7/functions/react_router.Link.html)
+
+## Link To
+- Attribute to di komponen Link bisa menerima parameter Object, dimana terdapat attribute pathname, search dan hash
+- Attribute pathname untuk lokasi path
+- Attribute search untuk query parameter
+- Attribute hash untuk #fragmen
+
+## NavLink
+- Salah satu yang biasa kita lakukan ketika membuat Link adalah, membedakan style Link yang sedang aktif dan yang tidak aktif
+- Biasanya, kita lakukan pengecekan, jika URL path yang sedang dikunjungi sama dengan tujuan Link, maka kita ubah style nya menjadi aktif
+- React Router menyediakan komponen khusus untuk mempermudah hal ini, cara penggunaannya sama seperti komponen Link, namun bedanya jika URL path saat ini sama dengan tujuan dari NavLink, maka secara otomatis NavLink akan menggunakan style a.active
+- [https://api.reactrouter.com/v7/functions/react_router.NavLink.html](https://api.reactrouter.com/v7/functions/react_router.NavLink.html)
+
+
+contoh di file :
+- []()
