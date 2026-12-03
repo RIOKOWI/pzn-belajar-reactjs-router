@@ -60,6 +60,57 @@
 ## BrowserRouter
 - Ketika menggunakan React Router, saat membuat melakukan render komponen menggunakan React, kita bisa bungkus aplikasi React kita menggunakan komponen BrowserRouter 
 - [https://api.reactrouter.com/v7/functions/react_router.BrowserRouter.html](https://api.reactrouter.com/v7/functions/react_router.BrowserRouter.html)
+```
+npm install react-router
+```
 
 contoh di file :
 - [src\main.jsx](src\main.jsx)
+
+---
+
+# Routing
+## Routing
+- Routing adalah pemetaan antara URL path dan komponen yang akan ditampilkan
+- Untuk melakukan Routing, kita bisa menggunakan komponen <Routes>
+- [https://api.reactrouter.com/v7/functions/react_router.Routes.html](https://api.reactrouter.com/v7/functions/react_router.Routes.html)
+- Dan untuk pemetaan tiap Routing nya, kita bisa gunakan komponen <Route>
+- [https://api.reactrouter.com/v7/functions/react_router.Route.html](https://api.reactrouter.com/v7/functions/react_router.Route.html)
+
+
+## Tugas
+- Sekarang kita akan coba membuat Routing sederhana, kita akan tambahkan 2 buah komponen Home dan About
+- Kita akan lakukan routing untuk path / ke Home
+- Dan path /about ke About
+
+## Nested Route
+- Saat nanti kita membuat routing, kadang terdapat routing yang memiliki prefix yang sama
+- Jika kita harus buat satu per satu, maka akan tidak efektif ketika pembuatan kode nya
+- Untungnya, React Router mendukung Nested Route
+- Kita bisa membuat komponen Route di dalam komponen Route, dan secara otomatis Route path di atasnya akan digunakan sebagai prefix path untuk child Route nya
+
+## Tugas
+- Sekarang kita akan coba buat komponen Product, Customer dan Seller
+- Kita akan buat 3 route
+- Route path /data/products ke Product
+- Route path /data/customers ke Customer
+- Route path /data/sellers ke Seller
+- Kita akan buat menggunakan Nested Route
+
+## Index Route
+- Komponen Route memiliki atribut spesial bernama index
+- Atribut ini digunakan sebagai default halaman index
+- Ini biasanya digunakan untuk path awal, misal /, atau untuk nested path /data/…
+- Contoh sebelumnya, saat kita membuka /data, maka tidak ada komponen yang ditampilkan, kita bisa tampilkan komponen yang kita mau dengan menggunakan Route index
+- Misal, sekarang kita akan buat komponen Data
+
+
+
+
+
+contoh di file :
+- [src\Home.jsx](src\Home.jsx)
+- [src\About.jsx](src\About.jsx)
+
+
+---
