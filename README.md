@@ -163,3 +163,25 @@ contoh di file :
 contoh di file :
 - [src\main.jsx](src\main.jsx)
 - [src\data\ProductDetail.jsx](src\data\ProductDetail.jsx)
+
+---
+
+# Star Segment
+## Star Segment
+- Jika route path diakhiri dengan /* (star segment), maka itu akan cocok dengan karakter apapun, termasuk karakter / itu sendiri
+- Misal, ketika kita memiliki path /files/*, maka itu akan cocok dengan /files/contoh dan /files/lagi/contoh
+- Star segment juga bisa diambil diambil nilainya pada useParams()
+
+
+## Tugas
+- Misal sekarang kita akan coba membuat komponen Image dengan Path /images/*
+
+
+## Star Segment sebagai Not Found Page
+- Apa yang terjadi jika kita mengakses URL Path yang tidak tersedia di Router?
+- Kita akan mendapatkan error bahwa tidak ada route yang cocok dengan path yang kita akses
+- Salah satu yang biasa dilakukan di React Router adalah, kita bisa menambah star segment untuk path /* pada bagian bawah sebagai handler untuk halaman Not Found
+- Sekarang kita akan coba buat komponen NotFound, dan registrasikan ke Route path /*
+
+
+

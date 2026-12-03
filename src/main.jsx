@@ -2,7 +2,7 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
 import App from './App.jsx'
-import { BrowserRouter, Route, Outlet, Routes } from 'react-router'
+import { BrowserRouter, Route, Routes } from 'react-router'
 import Home from './Home.jsx'
 import About from './About.jsx'
 import Product from './data/Product.jsx'
@@ -11,6 +11,7 @@ import Customer from './data/Customer.jsx'
 import Data from './data/Data.jsx'
 import DataLayout from './data/DataLayout.jsx'
 import ProductDetail from './data/ProductDetail.jsx'
+import Image from './Image.jsx'
 
 
 createRoot(document.getElementById('root')).render(
@@ -19,6 +20,7 @@ createRoot(document.getElementById('root')).render(
         <Routes>
           <Route path="/" element={<Home/>}/> {/* default route */}
           <Route path="/about" element={<About/>}/>  {/* path=kasih nama route element=ararhin ke page */}
+          <Route path="/images/*" element={<Image/>}/>  {/* star segment, enable semua char untuk di get. contoh: Image : c:/resbob.png*/}
 
           {/* nested route */}
           <Route path="/data" element={<DataLayout/>}> {/* data layout mengandung outlet yang bisa berganti dinamis sesuai dengan child page nya */}
