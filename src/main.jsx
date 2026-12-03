@@ -13,6 +13,7 @@ import DataLayout from './data/DataLayout.jsx'
 import ProductDetail from './data/ProductDetail.jsx'
 import Image from './Image.jsx'
 import NotFound from './NotFound.jsx'
+import ProductSearch from './data/ProductSearch.jsx'
 
 
 createRoot(document.getElementById('root')).render(
@@ -30,6 +31,7 @@ createRoot(document.getElementById('root')).render(
             <Route path="customers" element={<Customer/>}/> {/* baseUrl/data/customers */}
             <Route path="sellers" element={<Seller/>}/> {/* baseUrl/data/sellers */}
             <Route path="products/:id" element={<ProductDetail/>}/> {/* /:id dinamis route param */}
+            <Route path="products/search" element={<ProductSearch/>}/>
           </Route>
           <Route path="/*" element={<NotFound/>}/>  {/* star segment, akan mengarahkan ke page not found jika user akses route tidak terdaftar */}
 

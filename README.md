@@ -243,3 +243,22 @@ contoh di file :
 contoh di file :
 - [src\Home.jsx](src\Home.jsx)
 
+---
+
+# Use Search Param
+## Use Search Param
+- Saat menggunakan URL, kadang kita akan memanfaatkan Query Parameter untuk mengirim data
+- React Router menyediakan Hook useSearchParams() yang bisa kita gunakan untuk mendapatkan data Query Parameter
+- [https://api.reactrouter.com/v7/functions/react_router.useSearchParams.html](https://api.reactrouter.com/v7/functions/react_router.useSearchParams.html)
+- useSearchParams() akan mengembalikan Array yang berisi object URLSearchParams dan setter function nya
+- [https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams](https://developer.mozilla.org/en-US/docs/Web/API/URLSearchParams)
+
+
+## Tugas
+- Kita akan coba membuat halaman pencarian Product, data pencariannya akan kita kirim lewat Query Parameter
+- Kita akan buat komponen untuk halaman /data/products/search
+
+
+
+contoh di file :
+- []()

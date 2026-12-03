@@ -31,6 +31,7 @@ export default function DataLayout(){
                 <li><NavLink to="/data/products">Products</NavLink></li> 
                 <li><NavLink to="/data/customers">Customers</NavLink></li>
                 <li><NavLink to="/data/sellers">Sellers</NavLink></li>
+                <li><NavLink to="/data/search">Search Product</NavLink></li>
 
                 <li><NavLink to={{ 
                     pathname:"/data/products",
