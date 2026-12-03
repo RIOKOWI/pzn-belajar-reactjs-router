@@ -106,11 +106,11 @@ contoh di file :
 
 
 
-
-
 contoh di file :
 - [src\Home.jsx](src\Home.jsx)
 - [src\About.jsx](src\About.jsx)
-
+- [src\data\Product.jsx](src\data\Product.jsx)
+- [src\data\Customer.jsx](src\data\Customer.jsx)
+- [src\data\Seller.jsx](src\data\Seller.jsx)
 
 ---

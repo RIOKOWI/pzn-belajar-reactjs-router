@@ -5,13 +5,24 @@ import App from './App.jsx'
 import { BrowserRouter, Route, Routes } from 'react-router'
 import Home from './Home.jsx'
 import About from './About.jsx'
+import Product from './data/Product.jsx'
+import Seller from './data/Seller.jsx'
+import Customer from './data/Customer.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
       <BrowserRouter>
         <Routes>
-          <Route path="/" element={<Home/>}/>
-          <Route path="/about" element={<About/>}/>
+          <Route path="/" element={<Home/>}/> {/* default route */}
+          <Route path="/about" element={<About/>}/>  {/* path=kasih nama route element=ararhin ke page */}
+
+          {/* nested route */}
+          <Route path="/data">
+            <Route path="products" element={<Product/>}/> {/* baseUrl/data/products */}
+            <Route path="customers" element={<Customer/>}/> {/* baseUrl/data/customers */}
+            <Route path="sellers" element={<Seller/>}/> {/* baseUrl/data/sellers */}
+          </Route>
+
         </Routes>
       </BrowserRouter>
   </StrictMode>,
