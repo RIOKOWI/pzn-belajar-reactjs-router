@@ -134,3 +134,34 @@ contoh di file :
 contoh di file :
 - [src\data\DataLayout.jsx](src\data\DataLayout.jsx)
 - [src\main.jsx](src\main.jsx)
+
+---
+
+# Route Param
+## Route Param
+- Saat kita membuat URL Path, kadang kita tidak membuat Path yang statis, kadang kita membuat Path yang dinamis
+- Misal, kita ingin menambahkan id / kode pada Path, misal /products/123, dimana 123 adalah id dari Product
+- Di React Router, kita juga bisa lakukan itu dengan menambah tanda : (titik dua) diikuti dengan nama param, misal /products/:id, id dianggap sebagai parameter dinamis
+- Jika kita menggunakan /products/123, maka 123 akan dianggap sebagai data parameter id
+
+## Tugas
+- Kita akan tambahkan komponen ProductDetail, dimana komponen tersebut akan kita gunakan pada route path /data/products/:id
+
+
+## useParams()
+- Saat kita membuat Path yang dinamis, biasanya kita ingin mendapatkan informasi Path yang dinamis tersebut
+- Seluruh dynamic param yang terdapat di URL Path secara otomatis akan disimpan dalam object, dan kita bisa mengambilnya menggunakan function useParams()
+- [https://api.reactrouter.com/v7/functions/react_router.useParams.html](https://api.reactrouter.com/v7/functions/react_router.useParams.html)
+- Misal, sekarang kita akan coba tambahkan useParams() pada komponen ProductDetail
+
+## Multiple Route Param
+- Kita bisa menambahkan dynamic param pada Path lebih dari satu
+- Yang penting kita gunakan nama dynamic param yang berbeda, misal
+- /users/:userId/addresses/:addressId
+- Maka kita bisa dapatkan informasi userId dan addressId di Object hasil dari useParams()
+
+
+
+
+contoh di file :
+- []()
