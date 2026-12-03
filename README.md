@@ -223,3 +223,23 @@ contoh di file :
 - [src\main.jsx](src\main.jsx)
 - [src\data\DataLayout.jsx](src\data\DataLayout.jsx)
 - [src\assets\data.css](src\assets\data.css)
+
+---
+
+# Use Navigate
+## Use Navigate
+- Pada kasus tertentu, mungkin kita ingin melakukan navigasi dari satu halaman ke halaman lain menggunakan JavaScript
+- Untuk melakukan ini, React Router menyediakan Hooks useNavigate()
+- [https://api.reactrouter.com/v7/functions/react_router.useNavigate.html](https://api.reactrouter.com/v7/functions/react_router.useNavigate.html)
+- useNavigate() akan mengembalikan function yang bisa kita gunakan untuk berpindah ke halaman lain
+- [https://api.reactrouter.com/v7/interfaces/react_router.NavigateFunction.html](https://api.reactrouter.com/v7/interfaces/react_router.NavigateFunction.html)
+- Kita bisa gunakan parameter Path
+- [https://api.reactrouter.com/v7/interfaces/react_router.Path.html](https://api.reactrouter.com/v7/interfaces/react_router.Path.html)
+- Atau number (untuk maju/mundur)
+
+## Tugas
+- Kita akan tambahkan tombol di halaman Home untuk menuju halaman Data
+
+contoh di file :
+- [src\Home.jsx](src\Home.jsx)
+
