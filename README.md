@@ -30,3 +30,22 @@
 - Namun sayangnya, secara default, React tidak mendukung SPA dengan baik
 - Kita harus lakukan semuanya secara manual jika ingin mengganti-ganti isi dari halaman, dan itu sangat rumit dilakukan
 
+---
+
+# Router Library
+## Router Library
+- Salah satu hal yang bisa kita lakukan dibanding mengganti-ganti halaman secara manual, adalah menggunakan library khusus untuk itu, yaitu Router Library
+- Router Library adalah library yang digunakan agar Component yang ditampilkan bisa berbeda-beda tergantung dari URL yang diakses
+- Dengan begitu, kita bisa fokus membuat Component untuk halaman, tidak perlu memikirkan lagi kompleksitas bagaimana cara melakukan routing (menentukan Component mana yang ditampilkan untuk URL yang diakses)
+- Untungnya, banyak sekali Router Library yang tersedia untuk React
+
+
+## React Router
+- Ada banyak sekali Router Library yang bisa kita gunakan untuk React
+- [https://react.libhunt.com/libs/router/react](https://react.libhunt.com/libs/router/react)
+- Namun pada materi ini, kita akan menggunakan salah satu Router Library yang populer, yaitu adalah React Router
+- [https://reactrouter.com/](https://reactrouter.com/)
+- React Router adalah salah satu library untuk routing yang opensource dan saat ini sangat populer digunakan di ekosistem React
+- [https://github.com/remix-run/react-router](https://github.com/remix-run/react-router)
+
+
