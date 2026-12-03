@@ -1,4 +1,5 @@
-import { Link, Outlet } from "react-router";
+import { Link, NavLink, Outlet } from "react-router";
+import "../assets/data.css" // import css 
 
 export default function DataLayout(){
     return(
@@ -15,7 +16,7 @@ export default function DataLayout(){
                 <li><a href="/data/sellers">Sellers</a></li> */}
 
                 {/* Link Element best practice untuk pindah halaman */}
-                <li><Link to="/data/products">Products</Link></li> 
+                {/* <li><Link to="/data/products">Products</Link></li> 
                 <li><Link to="/data/customers">Customers</Link></li>
                 <li><Link to="/data/sellers">Sellers</Link></li>
 
@@ -24,7 +25,19 @@ export default function DataLayout(){
                     search:"?category=shoes",
                     hash:"#right",
                     // url nya akan menjadi : http://localhost:5173/data/products?category=shoes#right, ketika di klik 
-                }}>Product Shoe Url</Link></li>
+                }}>Product Shoe Url</Link></li> */}
+
+                {/* NAVLINK */}
+                <li><NavLink to="/data/products">Products</NavLink></li> 
+                <li><NavLink to="/data/customers">Customers</NavLink></li>
+                <li><NavLink to="/data/sellers">Sellers</NavLink></li>
+
+                <li><NavLink to={{ 
+                    pathname:"/data/products",
+                    search:"?category=shoes",
+                    hash:"#right",
+                    // url nya akan menjadi : http://localhost:5173/data/products?category=shoes#right, ketika di klik 
+                }}>Product Shoe Url</NavLink></li>
             </ul>
         </div>
         <div>

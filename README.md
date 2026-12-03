@@ -220,4 +220,6 @@ contoh di file :
 
 
 contoh di file :
-- []()
+- [src\main.jsx](src\main.jsx)
+- [src\data\DataLayout.jsx](src\data\DataLayout.jsx)
+- [src\assets\data.css](src\assets\data.css)
