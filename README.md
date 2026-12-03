@@ -160,8 +160,6 @@ contoh di file :
 - /users/:userId/addresses/:addressId
 - Maka kita bisa dapatkan informasi userId dan addressId di Object hasil dari useParams()
 
-
-
-
 contoh di file :
-- []()
+- [src\main.jsx](src\main.jsx)
+- [src\data\ProductDetail.jsx](src\data\ProductDetail.jsx)

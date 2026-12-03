@@ -10,7 +10,8 @@ import Seller from './data/Seller.jsx'
 import Customer from './data/Customer.jsx'
 import Data from './data/Data.jsx'
 import DataLayout from './data/DataLayout.jsx'
-import ProductLayout from './data/ProductLayout.jsx'
+import ProductDetail from './data/ProductDetail.jsx'
+
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -25,7 +26,7 @@ createRoot(document.getElementById('root')).render(
             <Route path="products" element={<Product/>}/> {/* baseUrl/data/products */}
             <Route path="customers" element={<Customer/>}/> {/* baseUrl/data/customers */}
             <Route path="sellers" element={<Seller/>}/> {/* baseUrl/data/sellers */}
-            <Route path="products/:id" element={<ProductLayout/>}/> {/* /:id dinamis route param */}
+            <Route path="products/:id" element={<ProductDetail/>}/> {/* /:id dinamis route param */}
           </Route>
 
         </Routes>
