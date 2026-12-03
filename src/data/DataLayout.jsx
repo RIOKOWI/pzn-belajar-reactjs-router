@@ -18,6 +18,13 @@ export default function DataLayout(){
                 <li><Link to="/data/products">Products</Link></li> 
                 <li><Link to="/data/customers">Customers</Link></li>
                 <li><Link to="/data/sellers">Sellers</Link></li>
+
+                <li><Link to={{ 
+                    pathname:"/data/products",
+                    search:"?category=shoes",
+                    hash:"#right",
+                    // url nya akan menjadi : http://localhost:5173/data/products?category=shoes#right, ketika di klik 
+                }}>Product Shoe Url</Link></li>
             </ul>
         </div>
         <div>
